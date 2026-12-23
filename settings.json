@@ -6,8 +6,8 @@
     "type": "offline"
   },
   "server": {
-    "ip": "RIVALSSMP-leFB99.aternos.me",
-    "port": 56014,
+    "ip": "rivalsmp19.playserver.pro",
+    "port": 10239,
     "version": "",
     "try-creative": false
   },
